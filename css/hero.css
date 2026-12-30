@@ -3,14 +3,13 @@
 }
 
 .hero.section {
-  padding: 0;
+  padding: 188px 0;
 }
 
 .hero-container {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  height: 600px;
   gap: 48px;
 }
 
@@ -21,8 +20,7 @@
 }
 
 .hero-btn {
-  width: 169px;
-  height: 56px;
   margin: 0 auto;
+  padding: 16px 32px;
   border-radius: 4px;
 }
