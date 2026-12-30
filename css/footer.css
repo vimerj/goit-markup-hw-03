@@ -9,3 +9,16 @@
 .footer .logo:active {
   color: var(--primary-light-color);
 }
+
+.footer-container {
+  padding: 100px 0;
+}
+
+.footer-content .logo {
+  display: inline-block;
+}
+
+.footer-content p {
+  margin-top: 16px;
+  width: 264px;
+}

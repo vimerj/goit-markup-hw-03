@@ -1,7 +1,28 @@
+.hero {
+  background-color: var(--primary-dark-color);
+}
+
+.hero.section {
+  padding: 0;
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 600px;
+  gap: 48px;
+}
+
 .hero-title {
+  max-width: 496px;
+  margin: 0 auto;
   color: var(--white-color);
 }
 
-.hero {
-  background-color: var(--primary-dark-color);
+.hero-btn {
+  width: 169px;
+  height: 56px;
+  margin: 0 auto;
+  border-radius: 4px;
 }
